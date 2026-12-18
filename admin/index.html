@@ -1,0 +1,81 @@
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml"><meta name="robots" content="noindex,nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administration | K-Fisc Conseil</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <style>
+    .login {
+      max-width: 520px;
+      margin: 8vh auto;
+    }
+
+    .login .content-card {
+      padding: 34px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="content-section">
+    <div class="container login">
+
+      <a class="brand" href="../index.html" style="color:#12304A">
+        K-Fisc<span> Conseil</span>
+      </a>
+
+      <div class="content-card" style="margin-top:25px">
+        <p class="eyebrow eyebrow-dark">ESPACE PRIVÉ</p>
+
+        <h1 style="font:700 2rem 'Playfair Display';color:#12304A">
+          Connexion à l'administration
+        </h1>
+
+        <p class="muted">
+          Accès réservé à l'administrateur du site.
+        </p>
+
+        <form id="login-form" class="form-grid" style="margin-top:22px">
+
+          <label>
+            Adresse e-mail
+            <input
+              name="email"
+              type="email"
+              required
+              autocomplete="username"
+            >
+          </label>
+
+          <label>
+            Mot de passe
+            <input
+              name="password"
+              type="password"
+              required
+              autocomplete="current-password"
+            >
+          </label>
+
+          <button class="button button-gold" type="submit">
+            Se connecter
+          </button>
+
+          <button type="button" id="forgot" class="mini">Mot de passe oublié ?</button><p id="status" class="muted" role="status"></p>
+
+        </form>
+      </div>
+
+      <a class="text-link" href="../index.html">
+        ← Retour au site
+      </a>
+
+    </div>
+  </main>
+
+  <script type="module" src="../assets/js/admin-login.js"></script>
+</body>
+</html>
