@@ -1,7 +1,7 @@
-// https://jvzohhsjwqoiurbaewrn.supabase.co/rest/v1/ sb_publishable_40Z6_a585HyaOPNgMRemNQ_IEf0mBf0
+// URL et clé publique (publishable) du projet Supabase K-Fisc.
 // Ne jamais mettre la clé service_role dans ce fichier.
-export const SUPABASE_URL = 'COLLER-ICI-L-URL-DU-PROJET';
-export const SUPABASE_ANON_KEY = 'COLLER-ICI-LA-CLE-PUBLISHABLE';
+export const SUPABASE_URL = 'https://jvzohhsjwqoiurbaewrn.supabase.co';
+export const SUPABASE_ANON_KEY = 'sb_publishable_40Z6_a585HyaOPNgMRemNQ_IEf0mBf0';
 let client = null;
 export async function getSupabase() {
   if (client) return client;
